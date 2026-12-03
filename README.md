@@ -226,4 +226,4 @@ python3 analyse_results.py
 
 ## License
 
-This project is provided for academic research purposes. See [LICENSE](LICENSE) for details.
+This project is provided for academic research purposes.
