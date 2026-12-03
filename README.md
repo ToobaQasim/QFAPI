@@ -221,17 +221,7 @@ python3 analyse_results.py
 | mTLS Client Auth | ECDSA P-256 | ML-DSA-44/65/87 |
 | JWT Signing | ES256 | ML-DSA-44/65/87 (full) or ES256+anchor (session-anchored) |
 
-## Citation
 
-If you use this work, please cite:
-
-```bibtex
-@article{qasim2026qfapi,
-  title={Q-FAPI: A Quantum-Secure Financial-grade API Architecture for Open Banking},
-  author={Qasim, Tooba and Rajarajan, Muttukrishnan and Ruj, Sushmita and Biswas, Sujit},
-  journal={IEEE Transactions on Emerging Topics in Computing},
-  year={2026}
-}
 ```
 
 ## License
