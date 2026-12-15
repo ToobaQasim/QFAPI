@@ -1,0 +1,37 @@
+# Private keys and credentials
+*.key
+*.pem
+*.p12
+*.pfx
+*.env
+.env.*
+
+# Certificate signing requests and serials
+*.csr
+*.srl
+
+# Generated certificates (use generate_certs.sh to recreate)
+certs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Experiment results (raw data)
+*.csv
+
+# Generated plots (reproducible from scripts)
+*.png
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
